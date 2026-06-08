@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -41,6 +41,30 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 133578917
+    locked: 0
+  - name: Grid
+    uniqueID: 23469053
+    locked: 0
+  - name: Threats
+    uniqueID: 1756648834
+    locked: 0
+  - name: ChainGlow
+    uniqueID: 949338519
+    locked: 0
+  - name: ChainCore
+    uniqueID: 949222313
+    locked: 0
+  - name: Dots
+    uniqueID: 23377153
+    locked: 0
+  - name: Particles
+    uniqueID: 2126294102
+    locked: 0
+  - name: Floats
+    uniqueID: 1044932750
+    locked: 0
   m_RenderingLayers:
   - Default
   - Light Layer 1
@@ -50,27 +74,3 @@ TagManager:
   - Light Layer 5
   - Light Layer 6
   - Light Layer 7
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 

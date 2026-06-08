@@ -1,0 +1,21 @@
+{
+    "name": "CC.View.Editor",
+    "rootNamespace": "CC.View.Editor",
+    "references": [
+        "CC.View",
+        "CC.Core",
+        "Unity.TextMeshPro",
+        "Unity.TextMeshPro.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

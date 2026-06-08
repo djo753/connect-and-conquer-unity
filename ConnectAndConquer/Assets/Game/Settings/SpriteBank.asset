@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21cddac9237da4778b4d6b17190daee2, type: 3}
+  m_Name: SpriteBank
+  m_EditorClassIdentifier: CC.View::CC.View.SpriteBank
+  circle: {fileID: 21300000, guid: 84d624ccd855b4a05a11f5c50d564a87, type: 3}
+  ring: {fileID: 21300000, guid: e6b722d32f80742af9c2a7aefa0125b8, type: 3}
+  star: {fileID: 21300000, guid: 9af8c0cb3f1b8433b8b1fd6875404f1c, type: 3}
+  mouth: {fileID: 21300000, guid: 508b54537eeed42348243c5789bc009f, type: 3}
+  square: {fileID: 21300000, guid: 02cc44e6a825a496fa2d913f37ef571e, type: 3}

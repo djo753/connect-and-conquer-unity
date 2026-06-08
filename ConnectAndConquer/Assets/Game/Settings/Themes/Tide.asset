@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b5d540a191a447099a7d7db3142360, type: 3}
+  m_Name: Tide
+  m_EditorClassIdentifier: CC.View::CC.View.ThemeAsset
+  key: tide
+  label: "Tide \xB7 reef"
+  dotStyle: 1
+  starfield: 0
+  dark: 1
+  bgTop: {r: 0.24705882, g: 0.8392157, b: 0.9019608, a: 1}
+  bgBot: {r: 0.039215688, g: 0.34901962, b: 0.39607844, a: 1}
+  grid: {r: 1, g: 1, b: 1, a: 0.18}
+  dotBody: {r: 0.8039216, g: 0.9529412, b: 0.9764706, a: 1}
+  dotBodyDark: {r: 0.49803922, g: 0.7882353, b: 0.8392157, a: 1}
+  dotShine: {r: 1, g: 1, b: 1, a: 1}
+  dotEye: {r: 0.05490196, g: 0.43137255, b: 0.49411765, a: 1}
+  leaf: {r: 0.7411765, g: 0.9647059, b: 1, a: 1}
+  threatBody: {r: 0.6039216, g: 0.35686275, b: 0.9411765, a: 1}
+  threatBodyDark: {r: 0.41568628, g: 0.2, b: 0.76862746, a: 1}
+  threatEye: {r: 0.14901961, g: 0.0627451, b: 0.2901961, a: 1}
+  reward: {r: 1, g: 0.5411765, b: 0.35686275, a: 1}
+  rewardDark: {r: 0.8784314, g: 0.4, b: 0.21176471, a: 1}
+  rewardCore: {r: 1, g: 0.8784314, b: 0.5411765, a: 1}
+  lineGlow: {r: 0.039215688, g: 0.3019608, b: 0.34901962, a: 1}
+  lineCore: {r: 0.7411765, g: 0.9647059, b: 1, a: 1}
+  pip: {r: 0.7411765, g: 0.9647059, b: 1, a: 1}
+  pipEmpty: {r: 1, g: 1, b: 1, a: 0.35}
+  flash: {r: 0.7411765, g: 0.9647059, b: 1, a: 0.5}
+  threatParticles:
+  - {r: 0.6039216, g: 0.35686275, b: 0.9411765, a: 1}
+  - {r: 0.7411765, g: 0.9647059, b: 1, a: 1}
+  - {r: 1, g: 0.5411765, b: 0.35686275, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  plantParticles:
+  - {r: 0.7411765, g: 0.9647059, b: 1, a: 1}
+  - {r: 0.8039216, g: 0.9529412, b: 0.9764706, a: 1}
+  - {r: 1, g: 0.5411765, b: 0.35686275, a: 1}
+  hudInk: {r: 0.91764706, g: 0.9843137, b: 1, a: 1}
+  hudInkSoft: {r: 0.91764706, g: 0.9843137, b: 1, a: 0.65}
+  panelBg: {r: 0.03137255, g: 0.27450982, b: 0.3137255, a: 0.55}
+  panelBorder: {r: 1, g: 1, b: 1, a: 0.18}
